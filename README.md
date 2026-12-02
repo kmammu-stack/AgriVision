@@ -1,4 +1,4 @@
-# 🌿 AgriVision — Transformer-Based Crop Disease Classification & Pest Detection
+# 🌿 AgriVision : Transformer-Based Crop Disease Classification & Pest Detection
 
 > Spot crop problems early. Act in time.
 
@@ -46,12 +46,11 @@ Built for **UN SDG 2: Zero Hunger** — early detection reduces crop loss.
 
 ## 🏗️ Architecture
 
-![High-level design]("C:\Users\PADMAVATHI\Downloads\AgriVision_HLD_v2.png")
+![High-level design](images/high-level-design.png)
 
 | Disease classification | Pest detection |
-|---|---|
-| ![Disease LLD]("C:\Users\PADMAVATHI\Downloads\AgriVision_Disease_LLD_simple.png") | ![Pest LLD]("C:\Users\PADMAVATHI\Downloads\AgriVision_Pest_LLD_simple.png") |
-
+|:---:|:---:|
+| ![Disease LLD](images/disease-lld.png) | ![Pest LLD](images/pest-lld.png) |
 ---
 
 ## 🤖 Models
@@ -128,7 +127,7 @@ To retrain, run the notebooks in order (1 to 5) on a Colab or Kaggle GPU.
 
 | Name | Links |
 |---|---|
-| Padmavathi K M | [GitHub](ADD_LINK_HERE) · [LinkedIn](ADD_LINK_HERE) |
+| Padmavathi K M | [GitHub]([ADD_LINK_HERE](https://github.com/kmammu-stack)) · [LinkedIn](www.linkedin.com/in/padmavathi-k-m) |
 | Poorvika H | [GitHub](ADD_LINK_HERE) · [LinkedIn](ADD_LINK_HERE) |
 | Nameeta M | [GitHub](ADD_LINK_HERE) · [LinkedIn](ADD_LINK_HERE) |
 
