@@ -46,11 +46,13 @@ Built for **UN SDG 2: Zero Hunger** — early detection reduces crop loss.
 
 ## 🏗️ Architecture
 
-![High-level design](images/high-level-design.png)
+![High-level design](
+https://github.com/kmammu-stack/AgriVision/blob/main/AgriVision_HLD_v2.png)
 
 | Disease classification | Pest detection |
 |:---:|:---:|
-| ![Disease LLD](images/disease-lld.png) | ![Pest LLD](images/pest-lld.png) |
+| ![Disease LLD](https://github.com/kmammu-stack/AgriVision/blob/main/AgriVision_Disease_LLD_simple.png) | ![Pest LLD](https://github.com/kmammu-stack/AgriVision/blob/main/AgriVision_Pest_LLD_simple.png) |
+
 ---
 
 ## 🤖 Models
